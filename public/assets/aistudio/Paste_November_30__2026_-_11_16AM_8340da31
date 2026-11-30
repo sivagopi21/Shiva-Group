@@ -1,0 +1,1019 @@
+Your uploaded logo gives SHIVA GROUP a strong identity already. The **blue gradient, circular emblem, and geometric S mark** are suitable for a modern, corporate, multi-sector business. I would build the website around this identity instead of changing the logo or introducing unrelated colors.
+
+The website should feel like a **premium blue corporate brand with an immersive 3D experience**, not a traditional agency template.
+
+Below is a complete, detailed, ready-to-copy website generation prompt that you can use with Lovable, Bolt, Cursor, Replit, Claude, or another AI website builder.
+
+# **SHIVA GROUP — Complete Website Development Prompt**
+
+# **SHIVA GROUP**
+
+CREATIVE · REALTY · EDUCATION · FINANCE
+
+# ***One vision. Multiple opportunities.***
+
+A multi-sector business connecting brands, people, property, global education and financial opportunities.
+
+## **1. Website vision**
+
+Create a fully responsive, premium, visually immersive, modern 3D website for **SHIVA GROUP**, a multi-service business operating across Telangana and Andhra Pradesh, India.
+
+The website must communicate that SHIVA GROUP is not limited to one industry. It brings four different service verticals together under one unified brand.
+
+### **Business divisions**
+
+1. **Design & Marketing** — Graphic design, branding, creative advertising, digital marketing and business promotion.
+2. **Real Estate & Interiors** — Residential property sales, property opportunities, real estate marketing and interior sales.
+3. **Study Abroad** — International education, university discovery, course selection, admission assistance and overseas education guidance.
+4. **Education Loans** — Education loan assistance, financial guidance and support for students planning higher education.
+
+The website must have a strong corporate identity, modern interaction design, premium visual quality, high credibility and a clear conversion strategy.
+
+# **2. Brand identity & color system**
+
+[Optune X - Best Marketing Agency Template | Framplates](https://images.openai.com/static-rsc-4/3itThtl_6pndZNltky0RTlbHid4-zKUPsbJkLAy-9PqYE1AQSGaW_ILCzpF0H_eYjvAbKUmrDDK4vG5lz6aYpqbJW6Q27OEwXCycTTUn6kRKmD2uYz-_ZKehKmXqrRzPfySVbQLIDJu_RNLPVBdXeqpMRZRsoTfhiTK0cRV3rdY?purpose=inline)
+
+[Business Innovation | UI/UX Landing Page :: Behance](https://images.openai.com/static-rsc-4/m6uc2hhpzKyJ1yB6KD3zJHYl1onHwUZSTtiHECW2KeN1dxFaC3d1R3-4W7r08kimlhDv0URj96AIPMJvhWSD8rFYp7Ygk2CjbPwU05Dk8etqNCtupci2ARaowiz8sFx6NJ7FClvIwTSW2_mXIyxmyL7hBydqwmMKVczGQGPVCQQ?purpose=inline)
+
+[Cybersecurity Platform Website Design | Dark Theme Hero Section by Saiful Islam on Dribbble](https://images.openai.com/static-rsc-4/V1TAhknzCCpQgH9h-NlZqE2y35wYh2KRnakZGel-Sgd40gN1wr6dbG2rp52v20rdprJo8iewhTk-495n_N53leS12g4KABrmkfqA7gg3_9OnTHWWuAM5WQplZ_3x6EGQGokd9GSyTCR-QoLIyLBUO0XiaK61oWP2a6ZN_-7Xdf0?purpose=inline)
+
+15
+
+Use the uploaded **SHIVA GROUP logo** as the primary brand asset.
+
+Logo reference: uploaded SHIVA GROUP logo with blue circular geometric S emblem and blue wordmark. Use the actual logo asset. Do not redraw, distort, recolor, replace, or change the logo proportions.
+
+### **Brand colors**
+
+\#0B1F46
+
+Deep navy
+
+\#164A9C
+
+Royal blue
+
+\#258BEE
+
+Electric blue
+
+\#16B9ED
+
+Sky blue
+
+\#EAF3FF
+
+Light blue
+
+\#FFFFFF
+
+White
+
+### **Color application**
+
+- Primary background: white and very light blue.
+- Dark sections: deep navy blue.
+- CTA buttons: royal blue to electric blue gradient.
+- Highlight text: electric blue.
+- Card backgrounds: white with subtle blue-gray shadows.
+- Interactive glow: blue, used very sparingly.
+- 3D objects: chrome, translucent glass, white surfaces and blue lighting.
+
+**Do not use green, orange, red, gold, or random colors.** Keep the entire experience within the blue color family, with white and neutral gray.
+
+# **3. Website technology & experience**
+
+Build a high-performance, modern website using:
+
+- React + Next.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion for animations
+- Three.js / React Three Fiber for 3D experiences
+- GSAP for advanced scroll animation where needed
+- Lucide icons
+- Responsive design for mobile, tablet and desktop
+
+### **Design characteristics**
+
+- Premium corporate visual design.
+- Large typography.
+- Minimal layouts.
+- Generous white space.
+- Blue gradient lighting.
+- Glassmorphism used selectively.
+- Cinematic scroll transitions.
+- Realistic 3D elements.
+- Smooth hover interactions.
+- Subtle parallax.
+- Fast loading and optimized assets.
+- SEO-friendly semantic HTML.
+- Accessibility support.
+- Professional mobile navigation.
+
+Avoid excessive animation that reduces usability or performance.
+
+# **4. Homepage — complete structure**
+
+## **Section 01 — Navigation**
+
+[kome inc. - Awwwards Honorable Mention](https://images.openai.com/static-rsc-4/fk6qD4d08WsnfqJuIXGTFsVRQfrj2K-TIGgbhU6U-fRmpX3BhQCOAJu4Hc8ygbqM53g9B0n-y2q6w7Dt0X2PZj2U9fL3hZoKgdnYXKeQqAPffNZqlHmbnfeAsiTt9bS_AMd3SEkHe4TQQrrVMhQmaRkdCrUyf4eewf7r74jGY6c?purpose=inline)
+
+[Nuvanta - Business Coach & Consulting Elementor Pro Template Kit by moxcreative](https://images.openai.com/static-rsc-4/QsWECtoOl1-k3pNF_nH5t2mtgHQluIpytiBhaNszdjf_skQ27q2smv-l7BQ04C246iqJsjzkAxunCr1BaaNbhvkVLoxp70S5doq1XcGUuveVn9ctswb97Elq_hE9hs1ZmZG5SV377B-DONhoBLSR6Ob_cWqWhIkpIt_vw4Fplww?purpose=inline)
+
+[Simple Navbar With Hover Effects | Aceternity UI](https://images.openai.com/static-rsc-4/vUoBO_GcDBQF8f8ZBCOH_JytwzovqaTbGt_-uSF44nJAMpLPqSOu-Aa97DTRIAmnXglbdTGvIlIrwcz15izPTozq6ExEXXLF_CEQ5QXetMigRdxoYKXzQDLLCangr_61zGjf-ZqF5gcpJXFWyKubWwiv9k370skvLvbVbASQ7d8?purpose=inline)
+
+4
+
+Create a floating or sticky navigation bar.
+
+**Left side:**
+
+- Uploaded SHIVA GROUP logo.
+- Maintain original logo aspect ratio.
+- Logo should be visible but not excessively large.
+
+**Right side navigation:**
+
+- Home
+- About
+- Services
+- Our Verticals
+- Contact
+
+CTA button:
+
+**Let's Talk →**
+
+Navigation behavior:
+
+- Transparent white navigation initially.
+- Smooth transition to white background with subtle shadow when scrolling.
+- Responsive mobile menu.
+- Menu opens with elegant slide or fade animation.
+- Contact CTA highlighted using royal blue.
+
+## **Section 02 — Hero section**
+
+[3d blue gradient glass layer texture with crystal sphere on white background. Abstract geometry design with rounded rectangle plate shapes and ball with reflection on glossy surface](https://images.openai.com/static-rsc-4/uSmSZ7kZhUi99l5DUbocwOVl80Xae8vMjuKjLhrX6kfAyqJTaSMKWjJwBEBpSPQacVGR3YPo4rJaljE3K-yeQnblMMei0u5xCSC0cAbsVmMUS0B7y4onWs7_5kMWnuVp03I3ySLgxE2TBPRFRFCGOzUUPqlivY50NJkQ7o_7NMYwwawjZE7-Z2H1eXw5pG-8?purpose=inline)
+
+[Glass sphere balanced on blue stairs in a clean geometric interior. Elegant modern image for architecture, luxury branding, and minimalist design. 3D render illustration.](https://images.openai.com/static-rsc-4/rJ5O25BBemt3FzG462-eooN80wLhF0oon1cAjUI1MBx0dgoMQhVXPNZybuENstKEJvnb-YOTL-TBJlAowtmiyVd8EebFb5ivZjJeqmcjKKnP_3h3eIALtvrKIecGc4kXSyk-SiWXPBX7UbD7hHw6SGDjT6ehtD5LrgTe5ZZFXTWP_8CNsLDy6QnW68Xk2L7k?purpose=inline)
+
+[Transparent glass with gradient colors, 3d rendering.](https://images.openai.com/static-rsc-4/0u-wW5HC3bm7xrF5rckhfNMu3AHL0p5FIplqD_vM5GiG_lKhjZQA-rw8cACu3wSIxPF9rqpEYG4rG_YUuRl3MC6is6ZcDEGY6vPjN99aL5tcfbo82O68eTGlEpeHfojI6Skx6HbSrXxvo3JvTqTgKG6hI-i1q8J5IHqYxEIDtoDJrNcnle7XjGzClhPCUiYD?purpose=inline)
+
+12
+
+### **Layout**
+
+Full-screen hero section with approximately 90–100vh height.
+
+Split layout:
+
+- Left: headline, description and CTAs.
+- Right: immersive 3D brand object.
+- Background: white fading into pale blue.
+- Add subtle blue gradient radial lighting.
+
+### **Hero headline**
+
+Recommended headline
+
+# **Different needs.**
+
+# **One vision. Infinite possibilities.**
+
+### **Hero description**
+
+SHIVA GROUP brings creative solutions, real estate opportunities, international education and education finance together under one platform. We help individuals, students and businesses move forward with the right services, guidance and opportunities.
+
+### **Buttons**
+
+Primary:
+
+**Explore Our Services →**
+
+Secondary:
+
+**Connect With Us**
+
+### **Hero visual**
+
+Create a high-quality interactive 3D composition containing:
+
+- Floating blue glass sphere.
+- Abstract circular form inspired by the SHIVA GROUP logo.
+- Transparent blue glass rings.
+- Geometric architectural structures.
+- Subtle floating particles.
+- Metallic reflections.
+- Light blue glow.
+
+The 3D composition should slowly rotate or react subtly to mouse movement.
+
+Do not use generic business stock images of people shaking hands.
+
+# **5. Section — What we do**
+
+### **Small label**
+
+`ONE GROUP. MULTIPLE SERVICES.`
+
+### **Heading**
+
+**Connecting people, businesses and opportunities.**
+
+### **Description**
+
+Every business and every individual has a different goal. From building a brand and marketing a business to finding the right property, exploring international education or navigating education finance, SHIVA GROUP brings diverse services together to simplify your next step.
+
+Create four large service cards with different visual treatments, while maintaining one consistent blue brand identity.
+
+[Kelvin Zero - Awwwards SOTD](https://images.openai.com/static-rsc-4/ic-1wQMZQ8oHQcMIvTuT5YILucvThhI2tMtMRqDGEPpbHeZ5alKg2a-tMvFusF0rLfcD3fatQbwnzcv78P0MZZGVsTj6Gh-sMRseZ6oIT6ecCWD-vSzH35OPSVAi9CCaPqqtDJO0tfXTgBJsf0hXHWiPkIKhxEuxcNJKBPuf0cw?purpose=inline)
+
+[Halfspace - A Visionary Digital Agency by Junaid Tariq ✌️ on Dribbble](https://images.openai.com/static-rsc-4/JPe2UstUDndtTewNb4yy2Y3scr_ZrjHcfP7RgYA_zdJgqnTl5ckjROpKWB_UbgVXOJmspkQ7_s9z97a85H_IR8cw0lgbc6DTUpnfr_6tJi1imDph3qWxQVsqC0IqDueQL-3CpFW95B7YYxmFk0-Odyht7PI92_XK6--KmwWam6M?purpose=inline)
+
+[Dashline - Website :: Behance](https://images.openai.com/static-rsc-4/KI4hvPOZTrNvu-rNfYI-CAfAGxpan8yrzMa45KvJATZMlUm1xNhv-hkbaQWItfwMul_aVHq9AGrvKnBhuRVo4CKtwrB6eN5lq4DzRY9o7WIsjQXQFct2oC3Y0LrOaKssGQOFZ3D6Ny8lP46P0ANymoDeAiOI08DmRuLxSRpKTHI?purpose=inline)
+
+12
+
+# **6. Service vertical 01 — Design & Marketing**
+
+[NexDev Studio | Best Web Development & Digital Agency in Ahmedabad](https://images.openai.com/static-rsc-4/v_1KaSxxNi9ZePX1XYXEXmVWNAb_S97QmDoQd5pnkfNZcFI_BYTjb5sKpR81JLMo67Igj7MGdIdi4ZbMotyryWMOfxxOyWNamnyj8hXrH3TJUhrJev7DX5upnD-3Ong8RMVjZ2IhBd_c5VSNKVhNNFyN8g2Y7_xwn8Q4A3D0cYs?purpose=inline)
+
+[Marvelous — Complete Design & IT Solution · MGIT & MCDITS](https://images.openai.com/static-rsc-4/z46Qt2dDWNW6zqzPWxWcuPSF61YUrZYSSkO2iEj3F4HFMp-jl5BQCb1D9S7TihafTvGtde_G1UYOJ6HB0kSD1E0XsSMcyoZOz5L8PV45fy76Sj_-95MfC4aSVT9CiwGjjuRb3C4N6p4xSUAhAEcB2gbBXACqF22CvV7OehYuMg8?purpose=inline)
+
+[Top 10 Best Branding Agencies in Aberdeen City | Best Agencies](https://images.openai.com/static-rsc-4/BsXmxlVysplz5v9ER9PrcxlG7asQAnbEd0rVHiZ_dqD7WeBU5iHQpYhh-x8b06BfVbCk99TQpQHNyTZC4weXKmd8xF4mayCF-HZ9nxTgOOPrYjUz9575QvThcz_U_yvx5rGv-7kNghQzzSPOHGDmmWAKbhQQki7o59WcwN7OVVU?purpose=inline)
+
+13
+
+### **Label**
+
+`01 / CREATIVE & GROWTH`
+
+### **Heading**
+
+**Ideas deserve more than just good visuals.**
+
+### **Content**
+
+We help businesses create a strong brand identity, communicate effectively, and build a meaningful digital presence through thoughtful design and marketing.
+
+Our approach combines creativity, strategic thinking and audience understanding to help brands stand out in a competitive market.
+
+### **Services**
+
+- Graphic Design
+- Logo & Brand Identity
+- Creative Strategy
+- Social Media Design
+- Social Media Marketing
+- Digital Marketing
+- Advertising Creatives
+- Campaign Design
+- Marketing Content
+- Business Promotion
+- Visual Communication
+
+### **CTA**
+
+**Build Your Brand With Us →**
+
+### **Visual direction**
+
+Create an interactive 3D design environment:
+
+- Floating poster mockups.
+- 3D typography.
+- Layered branding elements.
+- Blue glass creative panels.
+- Abstract advertising compositions.
+- Floating design frames.
+
+As users scroll, creative objects should transition into new layouts.
+
+# **7. Service vertical 02 — Real Estate & Interiors**
+
+[Bloom Fields 3, 4 BHK Villa by Sri Sai Saranya Housing for sale in Gundlapochampally Hyderabad](https://images.openai.com/static-rsc-4/qOK8qdMf8pkeZbc7SEhzNY0FF_mSs2ov5uIYcxMVEQw-K9oxRdOrkW7q1NRIplvvHQlUwv_gTMB0PGFGTXFaTcpU40MnQrnHZq-tggAVcl95eNAQUiBmL8IOb8DLyXAEzyqTx_x63iL7QNBAfEWvc6122ztwbgvbtmjnyW78CJs?purpose=inline)
+
+[Villa re:Form, Hyderabad — www.crestarchitects.com](https://images.openai.com/static-rsc-4/w86b2Vy36ceXpcfnR6D25WZkdS_EMl8W6kHSo4f2yRqiZGRQGIFprdmVtFeDlwh1q5I_dQe7oDdxsaGC_A-1Ouj6Zck1AcSJ3QGpfYdESTjHRXXn9m8xoFYAQR_fm0PF8qXkWK-r0ZMy50U3e2VoBnQjrZJ3Lt2fhyxs5jqF76E?purpose=inline)
+
+[Modern 4 BHK Villa in Jubilee Hills](https://images.openai.com/static-rsc-4/aYXfJiV2N6hJXZv5ZlntabUrE3MIwCr_J6XIM0z_f85l1WX_g9tNxbqZTLEY6M-dV8W0qc0icpayoNtuhfG2YqcvXHYSy4ySVfFZOhzNTiP2CB-fikgzvjJj9ukhg6x4LS8P2fHQYSpMGV4tBkFQSxsbwGZTfj7cYHu-gSLglII?purpose=inline)
+
+12
+
+### **Label**
+
+`02 / PROPERTY & LIVING`
+
+### **Heading**
+
+**Find a place that feels like your future.**
+
+### **Content**
+
+Finding the right property is more than a transaction. It is about choosing the right location, investment, lifestyle and future.
+
+SHIVA GROUP connects customers with property opportunities and interior sales solutions based on their preferences, needs and aspirations.
+
+### **Services**
+
+- Residential Property Sales
+- Property Discovery
+- Real Estate Marketing
+- Property Consultation
+- Apartment Sales
+- Villa Opportunities
+- Interior Sales
+- Interior Solutions
+
+### **CTA**
+
+**Explore Property Opportunities →**
+
+### **3D experience**
+
+Create a realistic 3D architectural scene:
+
+- Rotating architectural building.
+- Glass residential tower.
+- Floating blueprint lines.
+- Miniature modern home.
+- Soft blue sky environment.
+- Subtle camera movement.
+
+When scrolling, the building transitions into a residential environment.
+
+Design this section to feel like a premium real estate experience rather than a real estate broker's website.
+
+# **8. Service vertical 03 — Study Abroad**
+
+[Study Abroad Support for International Students | UniDoxia](https://images.openai.com/static-rsc-4/Om2M-9ATyLccRdcEQcKyJtv4sj0eSLJ5XZTaGH_U1nelSxCWfr5e7-_Oo0S8ip2Qn1drIaONxfDk6Djfk_WUVKbydCAOL6_EIXUJv-q1dFAvoPg-aVZkLQZKOKJH_m4Z2oopmLkvY5S4DVG2c-4yjJSlK8j2qPxgXba4VROtMXo?purpose=inline)
+
+[Cultural Shock for International Students: What to Expect When Studying Abroad | Study Abroad Courses](https://images.openai.com/static-rsc-4/EBY3-h2g5mphVVbI0lJYsqG5M57itjla6dbAU2ABHymCeXA2zvgT6StAHHqjut_rJMH1IiXZNOR9VwYBN0Yoq5AoJ9Vyf3LfZUY8jamyOjPvgJOUYYz0Pp_dlpLPIeogq4Ut1h9FjRs4_C2vPxQHf8ZIbMh6mBdwDBBEVHcWVA8?purpose=inline)
+
+[Oaks Overseas | Best Overseas Educational Consultancy](https://images.openai.com/static-rsc-4/1zaRyu-UodTvP58Zs5jn5ZLZnp38slfsF_UUGV_CsMNU4JnPFpGiKI1Z2oMr_KPTEB8oYrOSLzQ4VjHmZiXyq-ThzDZbh3KVORoFzWVtQrC8awkkWMFpvN7Sg7Zcmzdz_jUl2ipzRWvBmmhztzNIjfnl7dTjkUV7kDpTSrrbLhI?purpose=inline)
+
+7
+
+### **Label**
+
+`03 / GLOBAL EDUCATION`
+
+### **Heading**
+
+**Your ambitions have no borders.**
+
+### **Content**
+
+Planning to study abroad can be overwhelming. Finding the right university, selecting a course, understanding entry requirements, managing applications and preparing for your international journey require clarity and proper guidance.
+
+We help students explore overseas education opportunities and navigate their study-abroad journey with informed guidance.
+
+### **Services**
+
+- Study Abroad Counselling
+- University Selection
+- Course Selection
+- International Admissions
+- Application Assistance
+- Country Exploration
+- Student Guidance
+- Study Pathway Planning
+
+### **CTA**
+
+**Start Your Study Abroad Journey →**
+
+### **3D visual**
+
+Create an interactive blue 3D globe.
+
+On the globe, highlight destinations with floating labels:
+
+- United Kingdom
+- United States
+- Canada
+- Australia
+- Ireland
+- France
+- Germany
+
+The globe should rotate slowly.
+
+Country markers should appear with elegant blue animation.
+
+Floating elements:
+
+- Passport.
+- Graduation cap.
+- Plane trajectory.
+- University building silhouettes.
+- Globe rings.
+
+The scene should be futuristic but professional—not cartoonish.
+
+# **9. Service vertical 04 — Education Loans**
+
+[Dollar Bill Stair with Graduation Cap and Diploma](https://images.openai.com/static-rsc-4/9ifqTodrnMDwU-zfcE0Q69dXMMv7bGMxGcdJUFoRmXZ-8nxujE-MqLNM2DKyXMyUqRYXIiuVxgZtg3nrTe7wBQw4S13T08cYjdzjfxT2YxNqVHV6Bo1MOW_kXWwWjEKZ6yolSLOaIRxFm0ZgSnCYQNdyT5cSvS51X0pSB-DvJQq6CdZ9SnV6edcjg-Lf7JTW?purpose=inline)
+
+[WestField Campus | Higher Education & Professional Training in Sri Lanka](https://images.openai.com/static-rsc-4/N3NChIZRxguF__zeopHfADGGPgPRbU83dmSxXPtbFinCjhkbvCskp3WPNbdSS1JVwgpTmi6QdNpJCvgbOaDWpVt6o9AVJrq5M7EV7x7Kq2eikJ6NjIKajSZQIDaTTsbyJHPDg_G-S2FNZNDCEY2u3alKa2DeaQ-MAC0FXovVO1A?purpose=inline)
+
+[Micro-Growth: How Tiny Habits Drive Lasting Personal Change  – MindlyWave](https://images.openai.com/static-rsc-4/nAFInOpRmXyZRHdSC9MDShFgu9mythAPy6Oql_SZOdd8U2cTAQFI9rfOueyfefBa43vUWemrmNgJIKeABtE6Ukj8rUB_wGGtwVQrqwisS7HTAZi74vgFHQMSJeUTdMeeN0s4pEnj697-5mcgTXiIMw6ySJlDBDjPcpQ5RAPlnx8?purpose=inline)
+
+11
+
+### **Label**
+
+`04 / EDUCATION FINANCE`
+
+### **Heading**
+
+**The right financial support can move your future forward.**
+
+### **Content**
+
+Financing higher education is an important part of the study-abroad journey.
+
+SHIVA GROUP helps students explore education loan options, understand the assistance process, and navigate financial requirements for pursuing their academic goals.
+
+### **Services**
+
+- Education Loan Assistance
+- Loan Option Exploration
+- Student Financial Guidance
+- Documentation Guidance
+- Education Financing Support
+- Loan Application Assistance
+
+### **CTA**
+
+**Explore Education Loan Assistance →**
+
+### **Visual direction**
+
+Build an interactive 3D staircase rising upward, with graduation symbols and blue light elements.
+
+The visual represents:
+
+- Progress.
+- Education.
+- Financial opportunity.
+- Career growth.
+- Future success.
+
+Do not display false interest rates, guaranteed loan approvals or misleading financial claims.
+
+# **10. Section — Why SHIVA GROUP?**
+
+[AI Agent Skills构建：打造智能体核心能力 | 七牛云](https://images.openai.com/static-rsc-4/_yIjk88QvsSDeeA1Lq61ONL6sjlqSa_rbkjy8S-dsKX_EIc9XzEwEqNdCwF6_P9ibPUARqwhf46GL1wmwYPmEl694uyX0ij45wxJ7jhCZdPQjTK3pX1DkI1-LWJPvxnpDcupOtd2nqjhegVQF9K8INCMQeF9inSLVS2258yV6F8?purpose=inline)
+
+[Blue and white sphere network structure on white background](https://images.openai.com/static-rsc-4/hfexAq2ITypsWuZ_Z40xknOYCLU8h71euwcwOop9Lkr2n_ou_f7-yyTuOwJaqvHV2Yp1Ti-8QsNW0p2d3av6oGpT3x90ZlqJQg2aoHCjKj06adoZ6c5ebJTA4SL5vr7UJDySbAT6NA6NFgA7KTHqRLJ5n4glREin9xjvO0hNS3KOL7J1F_dKxXoLlX0eao1p?purpose=inline)
+
+[Connected Glass Spheres in Network](https://images.openai.com/static-rsc-4/QHo7Wm-3e53unpu5dSkxHlDSLIkmMeq5_0TkK6u_K7sTvfuB869uImC3dgFZQwjUvw8ncFlxIXraRUd_a1g7MAql3QHjzFftsPYlPatAGuDZ5HzzWTeuI6e9qJWm3uBdJComxebSt66aMBWDeQ6fMn4ho8M574dLku4MvedltWcU15lL4FpGDRkpOfMgy3pk?purpose=inline)
+
+7
+
+### **Heading**
+
+**More than services. A connected approach.**
+
+### **Description**
+
+What makes SHIVA GROUP different is the way we bring diverse services under one platform. We focus on understanding requirements, connecting the right solutions and creating a simpler experience for customers navigating different opportunities.
+
+### **Four differentiators**
+
+**Multiple Services. One Platform.**
+
+Access creative, property, education and finance-related services through one business ecosystem.
+
+**Requirement-Driven Approach**
+
+We understand the requirement first, rather than offering unnecessary services.
+
+**Creative & Practical Thinking**
+
+Combining creative ideas with real-world execution and practical solutions.
+
+**Built Around Relationships**
+
+Clear communication, customer-focused guidance and long-term connections.
+
+# **11. Section — Our process**
+
+### **Heading**
+
+**A clearer path from your need to the right solution.**
+
+Create a horizontal interactive 3D timeline on desktop and vertical timeline on mobile.
+
+## **01**
+
+**Understand**
+
+We learn about your goals, needs, budget and requirements.
+
+## **02**
+
+**Explore**
+
+We explore relevant options, ideas and opportunities.
+
+## **03**
+
+**Plan**
+
+We help you understand the available approach and next steps.
+
+## **04**
+
+**Move Forward**
+
+We connect you with the service and assistance relevant to your journey.
+
+# **12. Section — Interactive service selector**
+
+### **Heading**
+
+**What are you looking for today?**
+
+Create an interactive section where users select their requirement.
+
+Four large buttons/cards:
+
+## **✦ Creative & Marketing**
+
+I want to grow my business or brand.
+
+## **⌂ Real Estate**
+
+I'm looking for a property or interiors.
+
+## **◎ Study Abroad**
+
+I want to study in another country.
+
+## **↗ Education Loan**
+
+I need help with education financing.
+
+When a user selects a service:
+
+- Open a corresponding inquiry form.
+- Automatically populate the selected service.
+- Ask for name, phone number, email, and requirement.
+- Include consent to be contacted.
+- Submit the form to a backend.
+- Provide a success message.
+- Allow WhatsApp contact as an alternative.
+
+# **13. Section — About SHIVA GROUP**
+
+### **Heading**
+
+**Different industries. One connected vision.**
+
+### **Website copy**
+
+SHIVA GROUP is built around the idea that opportunities are easier to explore when the right services, information and guidance come together.
+
+Operating across creative and digital marketing, real estate and interiors, international education and education finance, we aim to make professional services more accessible, understandable and connected.
+
+Our vision is to build a trusted, multi-sector business that evolves with the needs of businesses, individuals, families and students.
+
+We believe growth begins with understanding, creativity brings possibilities to life, and meaningful relationships build lasting value.
+
+### **3D visual**
+
+- Blue abstract connected spheres.
+- Interconnected architectural structures.
+- Floating blue glass objects.
+- The SHIVA GROUP logo as a subtle visual focal point.
+
+# **14. Section — Frequently Asked Questions (SEO)**
+
+Create an accordion FAQ section with schema markup.
+
+### **General FAQs**
+
+**What is SHIVA GROUP?**
+
+SHIVA GROUP is a multi-sector business offering creative and digital marketing services, real estate and interior sales, study abroad guidance, and education loan assistance.
+
+**What services does SHIVA GROUP provide?**
+
+Our services include graphic design, branding, digital marketing, property sales, interior sales, overseas education guidance, university admissions assistance and education loan support.
+
+**Where is SHIVA GROUP located?**
+
+SHIVA GROUP operates from Hyderabad, Telangana, serving clients across Telangana and Andhra Pradesh.
+
+**How can I contact SHIVA GROUP?**
+
+You can contact us through our website inquiry form, phone, email or WhatsApp to discuss your requirement.
+
+### **Design & Marketing FAQs**
+
+**Do you offer graphic design and digital marketing services?**
+
+Yes. We provide creative design, branding, advertising creatives, social media design and digital marketing solutions for businesses.
+
+**Can you help a new business establish its brand identity?**
+
+Yes. We help businesses develop their visual identity, creative communication and promotional design requirements.
+
+### **Real Estate FAQs**
+
+**Can I contact SHIVA GROUP for property sales?**
+
+Yes. You can contact us to explore property opportunities and discuss your residential or real estate requirements.
+
+**Do you offer interior sales?**
+
+We offer interior-related sales and solutions. Contact our team to discuss your requirements.
+
+### **Study Abroad FAQs**
+
+**Can SHIVA GROUP help me study abroad?**
+
+We help students explore international education opportunities, university selection, course options and admission guidance.
+
+**Which countries can I explore for overseas education?**
+
+Students can enquire about destinations such as the UK, USA, Canada, Australia, Ireland, Germany and other international study destinations, depending on available services and eligibility.
+
+### **Education Loan FAQs**
+
+**Does SHIVA GROUP provide education loans?**
+
+We assist students in exploring education financing options and navigating the education loan assistance process. Loan approval and terms are determined by the respective lending institutions.
+
+# **15. Contact section — Conversion-focused**
+
+[3D trendy and futuristic Glass morphism website landing page template. Frosted glass partition with floating blue spheres.](https://images.openai.com/static-rsc-4/7rm0z8ooCEgukMbxWxT22ooWCdd5z0pxzlNxQRTxHtepMjLzgK_cnM1v9LsKs0KWkw5JW1DYwkolRzonsD_WZe3Gnaf04J1pMLTFk_SGy4dNzDZ1RHOM-NGVHWZrRiATt5lPP5Gmz8uVagJDkBmu6bQipdqiJGR5GgRv5yjl7wSxH9dMJ_uyAYhdyBRpmJ3B?purpose=inline)
+
+[3D trendy and futuristic website landing page template Glass morphism Rectangular frosted glass banner with floating blue spheres.](https://images.openai.com/static-rsc-4/H13SI48MME574-8zoc6P3oztdTaEcv-Exlsk-oLmZUH_2FJ4aUrmU6XyR5V2KJ2XyuLOc8cN-9rQk5lq3WunSUzqJ_9Z8XoNt47wKiTV9DHiGJYoqE4jIaP3craDqUVDgS13b38L_GMJuCQmHX4KQ9dE46ULOHGf2FavnJyvmkQtax0aLrwUyogM0cW6uh2b?purpose=inline)
+
+[3D geometric glassmorphism](https://images.openai.com/static-rsc-4/fNiErlaetdZWy3iVRI4vYxUbQyEF-5w6KbXrmIwr2wtjnI3qtzoXJ45vLzITLPt4A-O5-00KwHp621xIVhYTuvYZKr6pGitixVypOHRhKz6T7wq13P3BAu3ZxqJuaaIAtKWhFCD7ulC04fmNnXhwrDYsWJtIuapW0_eYQ0JwIxLD_GzIpmWzbk34bF2C46K8?purpose=inline)
+
+7
+
+### **Heading**
+
+**Let's find the right opportunity for you.**
+
+### **Description**
+
+Whether you're building a brand, exploring property, planning to study abroad or looking for education loan assistance, let's start with understanding what you need.
+
+### **Form fields**
+
+- Full Name
+- Phone Number
+- Email Address
+- Service Required
+  - Design & Marketing
+  - Real Estate & Interiors
+  - Study Abroad
+  - Education Loans
+- Your Requirement
+- Submit Inquiry
+
+### **Button**
+
+**Send Your Inquiry →**
+
+### **Contact alternatives**
+
+- Call Us
+- WhatsApp Us
+- Email Us
+
+Design the form in a white glass card with a light blue background and subtle blue shadow.
+
+# **16. Footer design**
+
+# **SHIVA GROUP**
+
+Different needs. One vision. Infinite possibilities.
+
+## **Explore**
+
+About Us
+
+Design & Marketing
+
+Real Estate & Interiors
+
+Study Abroad
+
+Education Loans
+
+© SHIVA GROUP. All rights reserved.
+
+Footer must include:
+
+- Company logo.
+- Short company description.
+- Navigation links.
+- Service links.
+- Contact information.
+- Instagram.
+- LinkedIn.
+- Facebook.
+- Privacy Policy.
+- Terms & Conditions.
+- Copyright.
+
+# **17. SEO strategy — Google search visibility**
+
+The website should be optimized to target real searches related to your services.
+
+## **Primary SEO keyword targets**
+
+### **Design & Marketing**
+
+- Graphic design services in Hyderabad
+- Digital marketing services Hyderabad
+- Branding agency Hyderabad
+- Social media marketing Hyderabad
+- Creative agency Hyderabad
+- Advertising design services
+- Business branding services
+
+### **Real Estate & Interiors**
+
+- Real estate Hyderabad
+- Residential properties in Hyderabad
+- Property sales Hyderabad
+- Apartments for sale Hyderabad
+- Real estate consultation Hyderabad
+- Interior sales Hyderabad
+
+### **Study Abroad**
+
+- Study abroad consultants Hyderabad
+- Overseas education consultants Telangana
+- Study in UK from India
+- Study in Canada from India
+- Study in Australia from India
+- International university admissions
+- Overseas education guidance
+
+### **Education Loans**
+
+- Education loan for studying abroad
+- Study abroad loan assistance
+- Overseas education financing
+- Education loan guidance Hyderabad
+- International education loan assistance
+
+Use these keywords naturally in headings, service descriptions, page titles and FAQs. Do not repeat them unnaturally or make unsupported claims about ranking.
+
+## **18. SEO page titles & meta descriptions**
+
+Homepage SEO
+
+**Title:**
+
+SHIVA GROUP | Digital Marketing, Real Estate & Study Abroad Hyderabad
+
+**Meta description:**
+
+SHIVA GROUP offers creative design, digital marketing, real estate, interior sales, study abroad guidance and education loan assistance in Hyderabad, Telangana.
+
+Design & Marketing
+
+**Title:**
+
+Graphic Design & Digital Marketing Services in Hyderabad | SHIVA GROUP
+
+**Meta description:**
+
+Build your brand with graphic design, branding, creative advertising and digital marketing services from SHIVA GROUP in Hyderabad.
+
+Real Estate
+
+**Title:**
+
+Real Estate & Property Sales in Hyderabad | SHIVA GROUP
+
+**Meta description:**
+
+Explore property opportunities, residential real estate and interior sales with SHIVA GROUP. Connect with us for property-related requirements in Hyderabad.
+
+Study Abroad
+
+**Title:**
+
+Study Abroad & Overseas Education Guidance | SHIVA GROUP
+
+**Meta description:**
+
+Explore overseas education, international universities, course selection and admission guidance with SHIVA GROUP.
+
+Education Loans
+
+**Title:**
+
+Education Loan Assistance for Study Abroad | SHIVA GROUP
+
+**Meta description:**
+
+Explore education loan options, financing requirements and loan assistance guidance for your international higher education journey with SHIVA GROUP.
+
+## **19. URL structure**
+
+Use clean SEO-friendly URLs.
+
+```
+/
+├── /about
+├── /services
+├── /design-marketing
+├── /real-estate
+├── /interiors
+├── /study-abroad
+├── /education-loans
+├── /contact
+├── /blog
+└── /privacy-policy
+```
+
+Every service must have a dedicated page, not just an anchor inside the homepage. This is important for Google indexing, keyword relevance, service-specific content and future growth.
+
+## **20. Blog / Insights section**
+
+[Blog home page — Untitled UI by Jordan Hughes® on Dribbble](https://images.openai.com/static-rsc-4/Wpu3uoSn8kfCvvEjuVXswO4Xok-nJ7nGwg6YjBk7q9iCUzvz5VQ-qoCDNh6kltto-oxJyIk9dek5t33rDE9ol-5_hNP9-fqnRRyPp__tUnJKL3gaO-LLZ-EZnbLPMDr3Yhk6ZuLaAAQq5Ov9zG70N2hTGSEKWoFWcdPrTEgudfA?purpose=inline)
+
+[Design Marketplace Webflow Template - Market | BRIX Templates](https://images.openai.com/static-rsc-4/_ONUvVqoHl_8w98MOY5wiY9VQBFsiKBqwVQxyQ68WmwTEgM6ePE2a8yYxsUutDxxPbbd8uMzpK8ZiNLrvTvThQxZ-jOzS4aT5YjtjPBukxp89m81_lRXiby6rLU3I-k_SKhVJYBHbpdTJGUibQq3NQ6q2AHJT5hVkLYcjQLcBm8?purpose=inline)
+
+[Lumina - Clean and Modular Multi-Page Bootstrap 5 HTML Template - Wrapmarket](https://images.openai.com/static-rsc-4/2O0iDKz3VpkpYHSW0WVG04q2wquHokHkIHHY1L2u_dlhvD2bCtsQVTjBXyYmD6eZCYEIq7aFKc_bHq3hbFfUEHlEGR9bDKLF8r2xetch53eJWb1esBvjstR9sH48cnZ3_7J_vKBqQuwl-0DZJ7aSOIQf3y1errNZUeZ4OwSna0s?purpose=inline)
+
+10
+
+### **Heading**
+
+**Insights for your next move.**
+
+Create a clean blog section where content can be published regularly.
+
+### **Categories**
+
+- Branding & Marketing
+- Business Growth
+- Real Estate
+- Interior Design
+- Study Abroad
+- International Education
+- Education Loans
+
+### **Suggested SEO articles**
+
+**Design & Marketing**
+
+- Why Branding Matters for Small Businesses in Hyderabad
+- Graphic Design vs Branding: What Does Your Business Actually Need?
+- How Digital Marketing Helps Local Businesses Generate Leads
+
+**Real Estate**
+
+- How to Choose the Right Property in Hyderabad
+- What First-Time Homebuyers Should Consider Before Buying a Home
+- Location, Budget and Lifestyle: Choosing Your Ideal Home
+
+**Study Abroad**
+
+- How to Study Abroad from India: A Complete Guide
+- How to Choose the Right Country for Your Master's Degree
+- What Students Should Know Before Applying to International Universities
+
+**Education Loans**
+
+- Education Loan for Studying Abroad: A Complete Guide for Indian Students
+- What Documents Are Required for an Overseas Education Loan?
+- How to Plan Your Study Abroad Budget
+
+Every article should have:
+
+- SEO title.
+- Meta description.
+- Featured image.
+- Author.
+- Publish date.
+- Structured headings.
+- Internal links.
+- Related articles.
+- CTA.
+
+# **21. The 3D animation plan**
+
+The site should use real 3D elements, not just CSS card rotations.
+
+[Fluid liquid blue glass shapes and spheres abstract background. 3d illustration](https://images.openai.com/static-rsc-4/l-1yUqSIATYE_QNzPFIsOve6J-4cAGzjKexDYOBZYfvpytGNXxvHd_vNsTImL84cO_62ZbSh3Y4msfdF0ZRhrB-Ni1jp74dTE3v3yJPQmdsY22__um9FrJ3DHRHnkHlwlZzZR_h4vGrMenqlQCVPVwjnEeSxcpPyWWe031s4PK7HbCz7Q3jvEHjT9Po3jVAA?purpose=inline)
+
+[Transparent glass with gradient colors, 3d rendering.](https://images.openai.com/static-rsc-4/XJJ85zPuvYHzwARluthGhWIwyy1RFe8aG7IukCrFSUs1Jnzp621wQRvS-0sjN9NlbrOjum3l3CJ5UCeryPDYEEXv-07aaHXNSOt_y6ZUr1YKBswHaVJDAQDkfC5JOzSzic7zipExYr_iDZ2ufRH_OSMvplyv5yqa5Xomkqk56HWkIKUjAYJQfAn-8k3WDSFf?purpose=inline)
+
+[Formas Geométricas 3D Elegantes,Minimalistas E Brilhantes Em Vidro Azul,Um Design De Arte Abstrata Minimalista E Contemporâneo | JPG baixar grátis - Pikbest](https://images.openai.com/static-rsc-4/4lUKPsvATiYlWWL7Y-krnC8CspMsyFCGYJt8hMpeVThKzKjLPI2hLATDQrrtsChVSLy7jt5rR8a4Jijw1AHAoOnW8IKQdaggl2I88VZylOAnkxHCzivzLr14MiraT9a6-F1JdO0VdiRBjebz8q9cXeZ-Coc7NVeriN2xP1sijVM?purpose=inline)
+
+13
+
+### **Homepage animation**
+
+The SHIVA GROUP logo's circular identity becomes the inspiration for a floating 3D sphere.
+
+### **Design & Marketing**
+
+3D floating design canvas, typography blocks and creative mockups.
+
+### **Real Estate**
+
+A floating 3D architectural structure, house or building.
+
+### **Study Abroad**
+
+Interactive globe with destination markers.
+
+### **Education Loans**
+
+Floating staircase or ascending abstract structures representing progression.
+
+### **Scroll animation**
+
+Each vertical transitions into the next using:
+
+- Fade.
+- Scale.
+- Depth.
+- Parallax.
+- Object rotation.
+- Smooth camera movement.
+- Blue light transition.
+
+### **Performance rules**
+
+- Lazy-load 3D scenes.
+- Use compressed textures.
+- Provide static fallback images.
+- Keep mobile rendering lightweight.
+- Avoid excessive particles.
+- Maintain accessibility and readable content.
+- Respect reduced-motion settings.
+
+# **22. Lead generation & conversion system**
+
+The website should not be just beautiful. It should generate actual inquiries.
+
+Every business vertical should have its own conversion funnel.
+
+**Design & Marketing**
+
+Get a brand consultation / Request a quote
+
+**Real Estate**
+
+Find a property / Schedule a call
+
+**Study Abroad**
+
+Talk to an education advisor / Start your profile
+
+**Education Loans**
+
+Check available assistance / Request guidance
+
+Integrate:
+
+- WhatsApp inquiry.
+- Call button.
+- Email.
+- Contact forms.
+- Service-specific lead capture.
+- Google Analytics 4.
+- Google Search Console.
+- Conversion tracking.
+- Meta Pixel where consent and applicable privacy requirements are satisfied.
+- CRM-ready form data.
+
+# **23. Advanced design touches**
+
+Add these elements for a more distinctive website:
+
+- Cursor-reactive 3D sphere in the hero section.
+- Logo-inspired circular loading animation.
+- Scroll progress indicator.
+- Interactive service cards.
+- Magnetic button hover effects.
+- Glass panels.
+- Blue gradient transitions.
+- Floating service labels.
+- Animated typography.
+- Dynamic 3D globe.
+- Architectural reveal animations.
+- Responsive mobile layout.
+- Custom page transitions.
+- Light/dark contrast between selected sections.
+- Smooth scrolling.
+- Contact CTA floating button.
+
+Do not sacrifice website speed for visual effects.
