@@ -316,14 +316,40 @@ async function startServer() {
         next();
         return;
       }
-      const seo = ROUTE_SEO_META[req.path];
-      if (seo && baseHtml) {
-        const html = baseHtml
-          .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeXml(seo.title)}</title>`)
+      if (baseHtml) {
+        const origin = resolveOrigin(req);
+        const canonicalUrl = `${origin}${req.path === '/' ? '' : req.path}`;
+        const absoluteLogo = `${origin}/assets/aistudio/shiva-logo-transparent.png`;
+        const seo = ROUTE_SEO_META[req.path];
+        let html = baseHtml
           .replace(
-            /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/>/,
-            `<meta name="description" content="${escapeXml(seo.description)}" />`
+            /<meta property="og:image" content="[^"]*" \/>/,
+            `<meta property="og:image" content="${escapeXml(absoluteLogo)}" />`
+          )
+          .replace(
+            /<meta name="twitter:image" content="[^"]*" \/>/,
+            `<meta name="twitter:image" content="${escapeXml(absoluteLogo)}" />`
+          )
+          .replace(
+            '</head>',
+            `    <link rel="canonical" href="${escapeXml(canonicalUrl)}" />\n    <meta property="og:url" content="${escapeXml(canonicalUrl)}" />\n  </head>`
           );
+        if (seo) {
+          html = html
+            .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeXml(seo.title)}</title>`)
+            .replace(
+              /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/>/,
+              `<meta name="description" content="${escapeXml(seo.description)}" />`
+            )
+            .replace(
+              /<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/>/,
+              `<meta property="og:title" content="${escapeXml(seo.title)}" />`
+            )
+            .replace(
+              /<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/>/,
+              `<meta property="og:description" content="${escapeXml(seo.description)}" />`
+            );
+        }
         res.type('text/html').send(html);
         return;
       }

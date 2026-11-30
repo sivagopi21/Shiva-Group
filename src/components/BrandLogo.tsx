@@ -3,34 +3,29 @@ interface BrandLogoProps {
   size?: 'sm' | 'md' | 'lg';
 }
 
-export const LOGO_ASSET_PATH = '/assets/aistudio/siva__925ef530.png';
+export const LOGO_ASSET_PATH = '/assets/aistudio/shiva-logo-transparent.png';
+export const LOGO_DARK_BG_PATH = '/assets/aistudio/shiva-logo-darkbg.png';
 
 /**
- * Displays the authentic uploaded SHIVA GROUP logo preserving original aspect ratio
- * and proportions with zero redrawing, recoloring, or distortion.
+ * Displays the authentic SHIVA GROUP logo with background removed,
+ * preserving exact original proportions with zero distortion.
  */
 export function BrandLogo({ variant = 'dark', size = 'md' }: BrandLogoProps) {
   const heightClass =
-    size === 'sm' ? 'h-11' : size === 'lg' ? 'h-20' : 'h-14';
+    size === 'sm'
+      ? 'h-14'
+      : size === 'lg'
+        ? 'h-24 sm:h-28'
+        : 'h-16 sm:h-[74px]';
 
-  if (variant === 'light') {
-    return (
-      <span className="inline-flex shrink-0 items-center justify-center rounded-xl bg-white px-2.5 py-1.5 shadow-sm select-none">
-        <img
-          src={LOGO_ASSET_PATH}
-          alt="SHIVA GROUP — Creative, Realty, Education and Finance"
-          className={`${heightClass} w-auto object-contain`}
-        />
-      </span>
-    );
-  }
+  const src = variant === 'light' ? LOGO_DARK_BG_PATH : LOGO_ASSET_PATH;
 
   return (
     <span className="inline-flex shrink-0 items-center select-none">
       <img
-        src={LOGO_ASSET_PATH}
+        src={src}
         alt="SHIVA GROUP — Creative, Realty, Education and Finance"
-        className={`${heightClass} w-auto object-contain mix-blend-multiply`}
+        className={`${heightClass} w-auto object-contain`}
       />
     </span>
   );

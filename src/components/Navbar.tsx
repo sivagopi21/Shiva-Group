@@ -79,7 +79,7 @@ export function Navbar({ onOpenInquiry }: NavbarProps) {
         />
       </div>
 
-      <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-8 px-4 sm:h-[88px] sm:px-6 lg:px-8">
         {/* Zone 1: Uploaded SHIVA GROUP Logo */}
         <Link
           to="/"

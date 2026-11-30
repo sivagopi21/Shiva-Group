@@ -13,7 +13,7 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link to="/" aria-label="SHIVA GROUP Home" className="inline-block">
-              <BrandLogo variant="light" size="md" />
+              <BrandLogo variant="light" size="lg" />
             </Link>
             <p className="mt-4 font-display text-lg font-medium text-[#EAF3FF]">
               {SITE_CONFIG.heroTagline}

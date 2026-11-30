@@ -53,7 +53,7 @@ function IntroLoader() {
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="relative flex h-32 w-32 items-center justify-center"
+            className="relative flex h-44 w-44 items-center justify-center"
           >
             <div className="absolute inset-0 animate-spin rounded-full border-2 border-[#EAF3FF] border-t-[#258BEE]" />
             <BrandLogo variant="dark" size="lg" />
