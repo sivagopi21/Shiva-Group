@@ -14,6 +14,74 @@ const ALLOWED_SERVICES = new Set([
   'Education Loans',
 ]);
 
+const ROUTE_SEO_META: Record<string, { title: string; description: string }> = {
+  '/': {
+    title: 'SHIVA GROUP Hyderabad | Digital Marketing, Real Estate, Study Abroad & Education Loans',
+    description:
+      'SHIVA GROUP in Hyderabad offers graphic design, digital marketing, residential real estate & interior sales, study abroad counselling, and education loan assistance across Telangana & Andhra Pradesh. Call +91 95814 25197.',
+  },
+  '/about': {
+    title: 'About SHIVA GROUP | Multi-Sector Business in Hyderabad, Telangana',
+    description:
+      'Learn about SHIVA GROUP in Hyderabad—uniting Design & Marketing, Real Estate & Interiors, Study Abroad guidance, and Education Loan assistance.',
+  },
+  '/services': {
+    title: 'Services & Business Verticals in Hyderabad | SHIVA GROUP',
+    description:
+      'Explore SHIVA GROUP services across graphic design, digital marketing, residential real estate, interior sales, study abroad counselling, and education loans.',
+  },
+  '/design-marketing': {
+    title: 'Graphic Design & Digital Marketing Services in Hyderabad | SHIVA GROUP',
+    description:
+      'Top branding, graphic design, advertising creatives, social media marketing, and digital marketing services in Hyderabad by SHIVA GROUP. Contact +91 95814 25197.',
+  },
+  '/real-estate': {
+    title: 'Real Estate, Residential Properties & Interior Sales in Hyderabad | SHIVA GROUP',
+    description:
+      'Explore residential property sales, apartments, villas, property consultation, and interior sales in Hyderabad with SHIVA GROUP. Call +91 95814 25197.',
+  },
+  '/interiors': {
+    title: 'Interior Sales & Residential Interior Solutions in Hyderabad | SHIVA GROUP',
+    description:
+      'Explore modern apartment and villa interior sales and residential living solutions in Hyderabad with SHIVA GROUP. Contact +91 95814 25197.',
+  },
+  '/study-abroad': {
+    title: 'Study Abroad Consultants Hyderabad | Overseas Education Guidance | SHIVA GROUP',
+    description:
+      'Trusted study abroad consultants in Hyderabad & Telangana for UK, USA, Canada, Australia, Ireland, France & Germany university admissions. Call +91 95814 25197.',
+  },
+  '/education-loans': {
+    title: 'Education Loan Assistance for Study Abroad Hyderabad | SHIVA GROUP',
+    description:
+      'Explore overseas education loan options, documentation guidance, and student financing assistance in Hyderabad with SHIVA GROUP. Call +91 95814 25197.',
+  },
+  '/blog': {
+    title: 'Insights & Guides | Branding, Real Estate, Study Abroad & Loans | SHIVA GROUP',
+    description:
+      'Read practical guides from SHIVA GROUP covering branding, digital marketing, Hyderabad real estate, interior living, overseas education, and education loans.',
+  },
+  '/contact': {
+    title: 'Contact SHIVA GROUP Hyderabad | +91 95814 25197 | shivagroup5197@gmail.com',
+    description:
+      'Contact SHIVA GROUP in Hyderabad at +91 95814 25197 or shivagroup5197@gmail.com for graphic design, digital marketing, real estate, study abroad, and education loan guidance.',
+  },
+};
+
+const BLOG_SLUGS = [
+  'why-branding-matters-for-small-businesses-in-hyderabad',
+  'graphic-design-vs-branding-what-does-your-business-actually-need',
+  'how-digital-marketing-helps-local-businesses-generate-leads',
+  'how-to-choose-the-right-property-in-hyderabad',
+  'what-first-time-homebuyers-should-consider-before-buying-a-home',
+  'location-budget-and-lifestyle-choosing-your-ideal-home',
+  'how-to-study-abroad-from-india-a-complete-guide',
+  'how-to-choose-the-right-country-for-your-masters-degree',
+  'what-students-should-know-before-applying-to-international-universities',
+  'education-loan-for-studying-abroad-a-complete-guide-for-indian-students',
+  'what-documents-are-required-for-an-overseas-education-loan',
+  'how-to-plan-your-study-abroad-budget',
+];
+
 interface InquiryRecord {
   id: string;
   fullName: string;
@@ -31,8 +99,6 @@ const DATA_DIR = path.resolve(process.cwd(), 'data');
 const INQUIRIES_FILE = path.resolve(DATA_DIR, 'inquiries.json');
 
 const memoryInquiries: InquiryRecord[] = [];
-
-// Simple in-memory sliding-window rate limiter per IP for form protection
 const rateLimitMap = new Map<string, number[]>();
 const RATE_WINDOW_MS = 15 * 60 * 1000;
 const RATE_MAX_REQUESTS = 15;
@@ -56,7 +122,6 @@ function persistInquiry(record: InquiryRecord): void {
   }
 
   try {
-    // Enforce confined path strictly inside DATA_DIR
     if (!INQUIRIES_FILE.startsWith(DATA_DIR + path.sep)) {
       return;
     }
@@ -83,6 +148,25 @@ function sanitizeString(value: unknown, maxLen: number): string {
   return value.trim().slice(0, maxLen);
 }
 
+function escapeXml(str: string): string {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function resolveOrigin(req: express.Request): string {
+  const envUrl = process.env.APP_URL;
+  if (envUrl && /^https?:\/\//i.test(envUrl)) {
+    return envUrl.replace(/\/$/, '');
+  }
+  const proto = req.protocol || 'https';
+  const host = req.get('host') || `localhost:${PORT}`;
+  return `${proto}://${host}`;
+}
+
 async function startServer() {
   const app = express();
   app.set('trust proxy', 1);
@@ -90,6 +174,57 @@ async function startServer() {
 
   app.get('/api/health', (_req, res) => {
     res.json({ status: 'ok', brand: 'SHIVA GROUP' });
+  });
+
+  // Search Engine Crawlability: robots.txt
+  app.get('/robots.txt', (req, res) => {
+    const origin = resolveOrigin(req);
+    res.type('text/plain').send(
+      [
+        'User-agent: *',
+        'Allow: /',
+        'Disallow: /api/',
+        '',
+        `Sitemap: ${origin}/sitemap.xml`,
+      ].join('\n')
+    );
+  });
+
+  // Search Engine Indexing: dynamic XML Sitemap covering every page & blog article
+  app.get('/sitemap.xml', (req, res) => {
+    const origin = resolveOrigin(req);
+    const today = new Date().toISOString().split('T')[0];
+
+    const staticPages = [
+      { path: '/', priority: '1.0', changefreq: 'weekly' },
+      { path: '/design-marketing', priority: '0.9', changefreq: 'weekly' },
+      { path: '/real-estate', priority: '0.9', changefreq: 'weekly' },
+      { path: '/interiors', priority: '0.85', changefreq: 'weekly' },
+      { path: '/study-abroad', priority: '0.9', changefreq: 'weekly' },
+      { path: '/education-loans', priority: '0.9', changefreq: 'weekly' },
+      { path: '/services', priority: '0.85', changefreq: 'weekly' },
+      { path: '/about', priority: '0.8', changefreq: 'monthly' },
+      { path: '/blog', priority: '0.85', changefreq: 'weekly' },
+      { path: '/contact', priority: '0.85', changefreq: 'monthly' },
+      { path: '/privacy-policy', priority: '0.3', changefreq: 'yearly' },
+      { path: '/terms', priority: '0.3', changefreq: 'yearly' },
+    ];
+
+    const blogPages = BLOG_SLUGS.map((slug) => ({
+      path: `/blog/${slug}`,
+      priority: '0.75',
+      changefreq: 'monthly',
+    }));
+
+    const urls = [...staticPages, ...blogPages]
+      .map(
+        (u) =>
+          `  <url>\n    <loc>${escapeXml(`${origin}${u.path}`)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+      )
+      .join('\n');
+
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>`;
+    res.type('application/xml').send(xml);
   });
 
   app.post('/api/inquiries', (req, res) => {
@@ -172,13 +307,27 @@ async function startServer() {
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(process.cwd(), 'dist');
-    app.use(express.static(distDir));
+    const indexPath = path.resolve(distDir, 'index.html');
+    const baseHtml = fs.existsSync(indexPath) ? fs.readFileSync(indexPath, 'utf8') : '';
+
+    app.use(express.static(distDir, { index: false }));
     app.get('*', (req, res, next) => {
       if (req.path.startsWith('/api/')) {
         next();
         return;
       }
-      res.sendFile(path.resolve(distDir, 'index.html'));
+      const seo = ROUTE_SEO_META[req.path];
+      if (seo && baseHtml) {
+        const html = baseHtml
+          .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeXml(seo.title)}</title>`)
+          .replace(
+            /<meta\s+name="description"\s+content="[\s\S]*?"\s*\/>/,
+            `<meta name="description" content="${escapeXml(seo.description)}" />`
+          );
+        res.type('text/html').send(html);
+        return;
+      }
+      res.sendFile(indexPath);
     });
   }
 

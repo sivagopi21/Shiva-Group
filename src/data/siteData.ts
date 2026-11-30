@@ -60,21 +60,43 @@ export const SITE_CONFIG = {
   heroTagline: 'Different needs. One vision. Infinite possibilities.',
   region: 'Hyderabad, Telangana & Andhra Pradesh, India',
   city: 'Hyderabad, Telangana',
-  phoneDisplay: '+91 40 4820 9100',
-  phoneHref: 'tel:+914048209100',
-  whatsappNumber: '914048209100',
-  email: 'hello@shivagroup.in',
-  emailHref: 'mailto:hello@shivagroup.in',
-  address: 'Financial District & Jubilee Hills Corridor, Hyderabad, Telangana, India',
+  phoneDisplay: '+91 95814 25197',
+  phoneRaw: '+919581425197',
+  phoneHref: 'tel:+919581425197',
+  whatsappNumber: '919581425197',
+  email: 'shivagroup5197@gmail.com',
+  emailHref: 'mailto:shivagroup5197@gmail.com',
+  address: 'Hyderabad, Telangana — Serving Telangana & Andhra Pradesh, India',
+  serviceAreas: [
+    'Hyderabad',
+    'HITEC City & Gachibowli',
+    'Jubilee Hills & Banjara Hills',
+    'Secunderabad',
+    'Warangal',
+    'Vijayawada',
+    'Visakhapatnam',
+    'Telangana & Andhra Pradesh',
+  ],
   socials: {
     instagram: 'https://instagram.com',
     linkedin: 'https://linkedin.com',
     facebook: 'https://facebook.com',
   },
   seo: {
-    homeTitle: 'SHIVA GROUP | Digital Marketing, Real Estate & Study Abroad Hyderabad',
+    homeTitle: 'SHIVA GROUP Hyderabad | Digital Marketing, Real Estate, Study Abroad & Education Loans',
     homeDescription:
-      'SHIVA GROUP offers creative design, digital marketing, real estate, interior sales, study abroad guidance and education loan assistance in Hyderabad, Telangana.',
+      'SHIVA GROUP in Hyderabad offers graphic design, digital marketing, residential real estate & interior sales, study abroad counselling, and education loan assistance across Telangana & Andhra Pradesh. Call +91 95814 25197.',
+    homeKeywords: [
+      'SHIVA GROUP Hyderabad',
+      'Digital marketing services Hyderabad',
+      'Graphic design & branding agency Hyderabad',
+      'Real estate & residential properties Hyderabad',
+      'Interior sales Hyderabad',
+      'Study abroad consultants Hyderabad',
+      'Overseas education consultants Telangana',
+      'Education loan assistance Hyderabad',
+      'Education loan for studying abroad',
+    ],
   },
 } as const;
 
@@ -104,10 +126,10 @@ export const CORE_VERTICALS: VerticalData[] = [
     darkTheme: false,
     heading: 'Ideas deserve more than just good visuals.',
     shortDescription:
-      'Graphic design, brand identity, creative advertising, digital marketing and structured business promotion for growing enterprises.',
+      'Graphic design, brand identity, creative advertising, social media marketing and digital growth campaigns in Hyderabad.',
     content: [
-      'We help businesses create a strong brand identity, communicate effectively, and build a meaningful digital presence through thoughtful design and marketing.',
-      'Our approach combines creativity, strategic thinking and audience understanding to help brands stand out in a competitive market across Hyderabad, Telangana and Andhra Pradesh.',
+      'We help businesses create a strong brand identity, communicate effectively, and build a meaningful digital presence through thoughtful graphic design and digital marketing services in Hyderabad.',
+      'Our approach combines creativity, strategic thinking and local audience understanding to help brands across Telangana and Andhra Pradesh stand out and generate qualified inquiries.',
     ],
     services: [
       'Graphic Design',
@@ -123,12 +145,13 @@ export const CORE_VERTICALS: VerticalData[] = [
       'Visual Communication',
     ],
     ctaLabel: 'Build Your Brand With Us',
-    funnelTitle: 'Get a Brand Consultation',
-    funnelSubtitle: 'Share your business stage and marketing goals to request a tailored branding or digital campaign quote.',
+    funnelTitle: 'Get a Brand & Marketing Consultation',
+    funnelSubtitle:
+      'Share your business stage and growth goals to request a tailored branding, graphic design, or digital marketing quote.',
     funnelAction: 'Request a Brand Quote',
     seoTitle: 'Graphic Design & Digital Marketing Services in Hyderabad | SHIVA GROUP',
     seoDescription:
-      'Build your brand with graphic design, branding, creative advertising and digital marketing services from SHIVA GROUP in Hyderabad.',
+      'Top branding, graphic design, advertising creatives, social media marketing, and digital marketing services in Hyderabad by SHIVA GROUP. Contact +91 95814 25197.',
     keywords: [
       'Graphic design services in Hyderabad',
       'Digital marketing services Hyderabad',
@@ -136,7 +159,7 @@ export const CORE_VERTICALS: VerticalData[] = [
       'Social media marketing Hyderabad',
       'Creative agency Hyderabad',
       'Advertising design services',
-      'Business branding services',
+      'Business branding services Hyderabad',
     ],
   },
   {
@@ -150,10 +173,10 @@ export const CORE_VERTICALS: VerticalData[] = [
     darkTheme: true,
     heading: 'Find a place that feels like your future.',
     shortDescription:
-      'Residential property sales, curated apartment and villa opportunities, real estate marketing and turnkey interior sales.',
+      'Residential property sales, curated apartments, villa opportunities and turnkey home interior sales in Hyderabad.',
     content: [
-      'Finding the right property is more than a transaction. It is about choosing the right location, investment, lifestyle and future.',
-      'SHIVA GROUP connects customers with residential property opportunities and interior sales solutions across Hyderabad, Telangana and Andhra Pradesh based on their preferences, needs and aspirations.',
+      'Finding the right residential property in Hyderabad is more than a transaction. It is about choosing the right location, long-term value, lifestyle and future.',
+      'SHIVA GROUP connects homebuyers and investors with verified apartment sales, villa opportunities, real estate consultation and interior sales solutions across Hyderabad, Telangana and Andhra Pradesh.',
     ],
     services: [
       'Residential Property Sales',
@@ -167,16 +190,18 @@ export const CORE_VERTICALS: VerticalData[] = [
     ],
     ctaLabel: 'Explore Property Opportunities',
     funnelTitle: 'Find a Property or Interior Solution',
-    funnelSubtitle: 'Tell us your preferred Hyderabad corridor, home type, or interior scope to schedule a consultation call.',
+    funnelSubtitle:
+      'Tell us your preferred Hyderabad corridor, home format, or interior scope to schedule a consultation call.',
     funnelAction: 'Schedule a Property Call',
-    seoTitle: 'Real Estate & Property Sales in Hyderabad | SHIVA GROUP',
+    seoTitle: 'Real Estate, Residential Properties & Interior Sales in Hyderabad | SHIVA GROUP',
     seoDescription:
-      'Explore property opportunities, residential real estate and interior sales with SHIVA GROUP. Connect with us for property-related requirements in Hyderabad.',
+      'Explore residential property sales, apartments, villas, property consultation, and interior sales in Hyderabad with SHIVA GROUP. Call +91 95814 25197.',
     keywords: [
       'Real estate Hyderabad',
       'Residential properties in Hyderabad',
       'Property sales Hyderabad',
       'Apartments for sale Hyderabad',
+      'Villa opportunities Hyderabad',
       'Real estate consultation Hyderabad',
       'Interior sales Hyderabad',
     ],
@@ -192,10 +217,10 @@ export const CORE_VERTICALS: VerticalData[] = [
     darkTheme: true,
     heading: 'Your ambitions have no borders.',
     shortDescription:
-      'Overseas education counselling, university discovery, course selection, international admissions and pathway planning.',
+      'Overseas education counselling, university shortlisting, course selection and admissions guidance for UK, USA, Canada, Australia & Europe.',
     content: [
-      'Planning to study abroad can be overwhelming. Finding the right university, selecting a course, understanding entry requirements, managing applications and preparing for your international journey require clarity and proper guidance.',
-      'We help students from Telangana, Andhra Pradesh and across India explore overseas education opportunities and navigate their study-abroad journey with informed guidance.',
+      'Planning to study abroad from India requires clarity across university discovery, course selection, entry requirements, applications and pre-departure preparation.',
+      'As overseas education consultants in Hyderabad serving Telangana and Andhra Pradesh, SHIVA GROUP guides students toward leading international universities across the UK, USA, Canada, Australia, Ireland, France and Germany.',
     ],
     services: [
       'Study Abroad Counselling',
@@ -208,19 +233,21 @@ export const CORE_VERTICALS: VerticalData[] = [
       'Study Pathway Planning',
     ],
     ctaLabel: 'Start Your Study Abroad Journey',
-    funnelTitle: 'Talk to an Education Advisor',
-    funnelSubtitle: 'Share your academic background and target destination to start building your overseas study profile.',
+    funnelTitle: 'Talk to an Overseas Education Advisor',
+    funnelSubtitle:
+      'Share your academic profile and target study country to receive structured university and course guidance.',
     funnelAction: 'Start Your Study Profile',
-    seoTitle: 'Study Abroad & Overseas Education Guidance | SHIVA GROUP',
+    seoTitle: 'Study Abroad Consultants Hyderabad | Overseas Education Guidance | SHIVA GROUP',
     seoDescription:
-      'Explore overseas education, international universities, course selection and admission guidance with SHIVA GROUP.',
+      'Trusted study abroad consultants in Hyderabad & Telangana for UK, USA, Canada, Australia, Ireland, France & Germany university admissions. Call +91 95814 25197.',
     keywords: [
       'Study abroad consultants Hyderabad',
       'Overseas education consultants Telangana',
       'Study in UK from India',
+      'Study in USA from India',
       'Study in Canada from India',
       'Study in Australia from India',
-      'International university admissions',
+      'International university admissions Hyderabad',
       'Overseas education guidance',
     ],
   },
@@ -235,10 +262,10 @@ export const CORE_VERTICALS: VerticalData[] = [
     darkTheme: false,
     heading: 'The right financial support can move your future forward.',
     shortDescription:
-      'Education loan option exploration, documentation guidance and structured financing support for higher education.',
+      'Education loan option exploration, documentation checklists and student financing assistance for international higher education.',
     content: [
-      'Financing higher education is an important part of the study-abroad journey.',
-      'SHIVA GROUP helps students explore education loan options, understand the assistance process, and navigate financial documentation requirements for pursuing their academic goals.',
+      'Financing higher education is a critical milestone in every international student’s journey.',
+      'SHIVA GROUP provides structured education loan guidance in Hyderabad to help students explore overseas education financing options, organize required documentation and navigate the application process clearly.',
     ],
     services: [
       'Education Loan Assistance',
@@ -250,19 +277,20 @@ export const CORE_VERTICALS: VerticalData[] = [
     ],
     ctaLabel: 'Explore Education Loan Assistance',
     funnelTitle: 'Check Available Loan Assistance',
-    funnelSubtitle: 'Request structured guidance on education loan options and required documentation for your target study destination.',
+    funnelSubtitle:
+      'Request clear guidance on overseas education loan options and documentation checklists for your target university.',
     funnelAction: 'Request Loan Guidance',
     disclaimer:
       'SHIVA GROUP provides education loan assistance and process guidance. Final loan eligibility, interest rates, approval decisions, and terms are determined solely by the respective lending institutions.',
-    seoTitle: 'Education Loan Assistance for Study Abroad | SHIVA GROUP',
+    seoTitle: 'Education Loan Assistance for Study Abroad Hyderabad | SHIVA GROUP',
     seoDescription:
-      'Explore education loan options, financing requirements and loan assistance guidance for your international higher education journey with SHIVA GROUP.',
+      'Explore overseas education loan options, documentation guidance, and student financing assistance in Hyderabad with SHIVA GROUP. Call +91 95814 25197.',
     keywords: [
       'Education loan for studying abroad',
-      'Study abroad loan assistance',
-      'Overseas education financing',
+      'Study abroad loan assistance Hyderabad',
+      'Overseas education financing India',
       'Education loan guidance Hyderabad',
-      'International education loan assistance',
+      'International education loan assistance Telangana',
     ],
   },
 ];
@@ -281,7 +309,7 @@ export const INTERIORS_VERTICAL: VerticalData = {
     'Thoughtful residential interior sales and tailored living solutions for apartments, villas and newly acquired homes in Hyderabad.',
   content: [
     'Acquiring a residential property is only the beginning. Turning an apartment or villa into a refined, functional home requires balanced spatial planning, quality finishes and reliable execution.',
-    'SHIVA GROUP connects homeowners and property buyers across Hyderabad with curated interior sales solutions aligned with their lifestyle, timelines and budget expectations.',
+    'SHIVA GROUP connects homeowners and property buyers across Hyderabad, Telangana and Andhra Pradesh with curated interior sales solutions aligned with their lifestyle, handover timelines and budget expectations.',
   ],
   services: [
     'Interior Sales',
@@ -295,11 +323,12 @@ export const INTERIORS_VERTICAL: VerticalData = {
   ],
   ctaLabel: 'Discuss Interior Solutions',
   funnelTitle: 'Plan Your Home Interiors',
-  funnelSubtitle: 'Share your property type, handover timeline, and space requirements to connect with our interior sales specialists.',
+  funnelSubtitle:
+    'Share your property type, handover timeline, and space requirements to connect with our interior sales specialists.',
   funnelAction: 'Request Interior Consultation',
-  seoTitle: 'Interior Sales & Residential Interior Solutions Hyderabad | SHIVA GROUP',
+  seoTitle: 'Interior Sales & Residential Interior Solutions in Hyderabad | SHIVA GROUP',
   seoDescription:
-    'Explore residential interior sales and home interior solutions in Hyderabad with SHIVA GROUP for modern apartments and villas.',
+    'Explore modern apartment and villa interior sales and residential living solutions in Hyderabad with SHIVA GROUP. Contact +91 95814 25197.',
   keywords: [
     'Interior sales Hyderabad',
     'Home interior solutions Hyderabad',
@@ -479,63 +508,63 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'General',
     question: 'What is SHIVA GROUP?',
     answer:
-      'SHIVA GROUP is a multi-sector business offering creative and digital marketing services, real estate and interior sales, study abroad guidance, and education loan assistance.',
+      'SHIVA GROUP is a multi-sector business in Hyderabad offering creative and digital marketing services, real estate and interior sales, study abroad guidance, and education loan assistance.',
   },
   {
     id: 'gen-2',
     category: 'General',
     question: 'What services does SHIVA GROUP provide?',
     answer:
-      'Our services include graphic design, branding, digital marketing, property sales, interior sales, overseas education guidance, university admissions assistance and education loan support.',
+      'Our services include graphic design, branding, digital marketing, residential property sales, interior sales, overseas education counselling, university admissions assistance and education loan support.',
   },
   {
     id: 'gen-3',
     category: 'General',
     question: 'Where is SHIVA GROUP located?',
     answer:
-      'SHIVA GROUP operates from Hyderabad, Telangana, serving clients across Telangana and Andhra Pradesh.',
+      'SHIVA GROUP operates from Hyderabad, Telangana, serving clients across Hyderabad, Telangana and Andhra Pradesh.',
   },
   {
     id: 'gen-4',
     category: 'General',
     question: 'How can I contact SHIVA GROUP?',
     answer:
-      'You can contact us through our website inquiry form, phone, email or WhatsApp to discuss your requirement.',
+      'You can contact SHIVA GROUP by calling or WhatsApping +91 95814 25197, emailing shivagroup5197@gmail.com, or submitting our website inquiry form.',
   },
   {
     id: 'dm-1',
     category: 'Design & Marketing',
-    question: 'Do you offer graphic design and digital marketing services?',
+    question: 'Do you offer graphic design and digital marketing services in Hyderabad?',
     answer:
-      'Yes. We provide creative design, branding, advertising creatives, social media design and digital marketing solutions for businesses.',
+      'Yes. We provide graphic design, brand identity, advertising creatives, social media design and digital marketing solutions for businesses across Hyderabad, Telangana and Andhra Pradesh.',
   },
   {
     id: 'dm-2',
     category: 'Design & Marketing',
     question: 'Can you help a new business establish its brand identity?',
     answer:
-      'Yes. We help businesses develop their visual identity, creative communication and promotional design requirements.',
+      'Yes. We help new and growing businesses develop their visual identity, creative communication and promotional design requirements.',
   },
   {
     id: 're-1',
     category: 'Real Estate',
-    question: 'Can I contact SHIVA GROUP for property sales?',
+    question: 'Can I contact SHIVA GROUP for property sales in Hyderabad?',
     answer:
-      'Yes. You can contact us to explore property opportunities and discuss your residential or real estate requirements.',
+      'Yes. You can contact us to explore curated residential property opportunities, apartments, villas and real estate consultation in Hyderabad.',
   },
   {
     id: 're-2',
     category: 'Real Estate',
     question: 'Do you offer interior sales?',
     answer:
-      'We offer interior-related sales and solutions. Contact our team to discuss your requirements.',
+      'We offer residential interior sales and living solutions for apartments and villas. Contact our team at +91 95814 25197 to discuss your requirements.',
   },
   {
     id: 'sa-1',
     category: 'Study Abroad',
-    question: 'Can SHIVA GROUP help me study abroad?',
+    question: 'Can SHIVA GROUP help me study abroad from India?',
     answer:
-      'We help students explore international education opportunities, university selection, course options and admission guidance.',
+      'We help students from Hyderabad, Telangana and Andhra Pradesh explore international education opportunities, university selection, course options and admission guidance.',
   },
   {
     id: 'sa-2',

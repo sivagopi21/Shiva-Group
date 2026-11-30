@@ -47,7 +47,22 @@ export function VerticalPage({ verticalId, onOpenInquiry }: VerticalPageProps) {
 
   return (
     <>
-      <SeoHead title={vertical.seoTitle} description={vertical.seoDescription} includeFaqSchema />
+      <SeoHead
+        title={vertical.seoTitle}
+        description={vertical.seoDescription}
+        keywords={vertical.keywords}
+        includeFaqSchema
+        breadcrumbs={[
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+          { name: vertical.name, path: vertical.route },
+        ]}
+        serviceSchema={{
+          name: `${vertical.name} in Hyderabad — SHIVA GROUP`,
+          description: vertical.seoDescription,
+          services: vertical.services,
+        }}
+      />
 
       {/* Hero Section */}
       <section

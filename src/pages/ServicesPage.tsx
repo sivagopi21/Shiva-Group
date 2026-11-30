@@ -20,7 +20,18 @@ export function ServicesPage({ onOpenInquiry }: ServicesPageProps) {
     <>
       <SeoHead
         title="Services & Business Verticals in Hyderabad | SHIVA GROUP"
-        description="Explore SHIVA GROUP services across Design & Marketing, Real Estate, Interior Sales, Study Abroad guidance, and Education Loan assistance in Hyderabad."
+        description="Explore SHIVA GROUP services across Design & Marketing, Real Estate, Interior Sales, Study Abroad guidance, and Education Loan assistance in Hyderabad. Call +91 95814 25197."
+        keywords={[
+          'SHIVA GROUP services Hyderabad',
+          'Digital marketing Hyderabad',
+          'Real estate Hyderabad',
+          'Study abroad consultants Hyderabad',
+          'Education loan assistance Hyderabad',
+        ]}
+        breadcrumbs={[
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+        ]}
       />
 
       <section className="shiva-hero-bg pt-28 pb-16 sm:pt-32">

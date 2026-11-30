@@ -13,7 +13,12 @@ export function AboutPage({ onOpenInquiry }: AboutPageProps) {
     <>
       <SeoHead
         title="About SHIVA GROUP | Multi-Sector Business in Hyderabad, Telangana"
-        description="Learn about SHIVA GROUP—connecting brands, families, homebuyers and students across creative marketing, real estate, study abroad, and education loan guidance."
+        description="Learn about SHIVA GROUP in Hyderabad—connecting brands, families, homebuyers and students across creative marketing, real estate, study abroad, and education loan guidance. Call +91 95814 25197."
+        keywords={SITE_CONFIG.seo.homeKeywords}
+        breadcrumbs={[
+          { name: 'Home', path: '/' },
+          { name: 'About', path: '/about' },
+        ]}
       />
 
       <section className="shiva-hero-bg pt-28 pb-16 sm:pt-32 sm:pb-24">

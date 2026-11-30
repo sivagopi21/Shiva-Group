@@ -38,6 +38,12 @@ export function BlogArticlePage({ onOpenInquiry }: BlogArticlePageProps) {
       <SeoHead
         title={article.seoTitle}
         description={article.metaDescription}
+        keywords={[article.category, article.verticalName, 'SHIVA GROUP Hyderabad', 'Telangana']}
+        breadcrumbs={[
+          { name: 'Home', path: '/' },
+          { name: 'Insights', path: '/blog' },
+          { name: article.title, path: `/blog/${article.slug}` },
+        ]}
         articleSchema={{
           headline: article.title,
           description: article.metaDescription,

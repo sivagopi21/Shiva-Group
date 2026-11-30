@@ -7,8 +7,13 @@ export function ContactPage() {
   return (
     <>
       <SeoHead
-        title="Contact SHIVA GROUP Hyderabad | Branding, Real Estate, Study Abroad & Loans"
-        description="Contact SHIVA GROUP in Hyderabad for graphic design, digital marketing, real estate, interior sales, study abroad guidance, or education loan assistance."
+        title="Contact SHIVA GROUP Hyderabad | +91 95814 25197 | shivagroup5197@gmail.com"
+        description="Contact SHIVA GROUP in Hyderabad at +91 95814 25197 or shivagroup5197@gmail.com for graphic design, digital marketing, real estate, interior sales, study abroad counselling, and education loan assistance."
+        keywords={SITE_CONFIG.seo.homeKeywords}
+        breadcrumbs={[
+          { name: 'Home', path: '/' },
+          { name: 'Contact', path: '/contact' },
+        ]}
       />
 
       <section className="shiva-hero-bg pt-28 pb-20 sm:pt-32 sm:pb-24">
@@ -22,7 +27,7 @@ export function ContactPage() {
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#475569]">
               Whether you&apos;re building a brand, exploring residential property or interiors, planning to study
-              abroad, or looking for education loan assistance, start by sharing what you need.
+              abroad, or looking for education loan assistance, reach our Hyderabad team directly.
             </p>
 
             <div className="mt-8 space-y-3.5">
@@ -53,7 +58,7 @@ export function ContactPage() {
                 <div>
                   <span className="block text-xs font-medium text-[#64748B]">WhatsApp Us</span>
                   <span className="font-display text-sm font-semibold text-[#0B1F46]">
-                    Direct WhatsApp Support
+                    Chat on WhatsApp ({SITE_CONFIG.phoneDisplay})
                   </span>
                 </div>
               </a>
@@ -78,18 +83,15 @@ export function ContactPage() {
                   <MapPin className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <div>
-                  <span className="block text-xs font-medium text-[#64748B]">Office &amp; Coverage</span>
+                  <span className="block text-xs font-medium text-[#64748B]">Service Coverage</span>
                   <span className="text-sm font-medium text-[#0B1F46]">{SITE_CONFIG.address}</span>
-                  <span className="mt-1 block text-xs text-[#64748B]">
-                    Serving Hyderabad, Telangana &amp; Andhra Pradesh
-                  </span>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <InquiryForm submitLabel="Send Your Inquiry" />
+            <InquiryForm submitLabel="Send Your Inquiry" showContactAlternatives={false} />
           </div>
         </div>
       </section>

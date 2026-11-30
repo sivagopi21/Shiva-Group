@@ -225,7 +225,7 @@ export function InquiryForm({
             autoComplete="tel"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91 98480 00000"
+            placeholder="+91 95814 25197"
             className="mt-1.5 w-full rounded-lg border border-[#164A9C]/20 bg-white px-3.5 py-2.5 text-sm text-[#0B1F46] placeholder:text-[#94A3B8] focus:border-[#258BEE] focus:outline-none focus:ring-2 focus:ring-[#258BEE]/20"
             required
           />
@@ -244,7 +244,7 @@ export function InquiryForm({
             autoComplete="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="you@company.com"
+            placeholder="yourname@gmail.com"
             className="mt-1.5 w-full rounded-lg border border-[#164A9C]/20 bg-white px-3.5 py-2.5 text-sm text-[#0B1F46] placeholder:text-[#94A3B8] focus:border-[#258BEE] focus:outline-none focus:ring-2 focus:ring-[#258BEE]/20"
             required
           />

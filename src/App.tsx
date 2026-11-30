@@ -50,18 +50,13 @@ function IntroLoader() {
           aria-hidden="true"
         >
           <motion.div
-            initial={{ scale: 0.9, opacity: 0 }}
+            initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="flex flex-col items-center gap-4"
+            className="relative flex h-32 w-32 items-center justify-center"
           >
-            <div className="relative flex h-20 w-20 items-center justify-center">
-              <div className="absolute inset-0 animate-spin rounded-full border-2 border-[#EAF3FF] border-t-[#258BEE]" />
-              <BrandLogo variant="dark" size="md" showWordmark={false} />
-            </div>
-            <span className="font-display text-sm font-bold tracking-[0.18em] text-[#0B1F46]">
-              SHIVA GROUP
-            </span>
+            <div className="absolute inset-0 animate-spin rounded-full border-2 border-[#EAF3FF] border-t-[#258BEE]" />
+            <BrandLogo variant="dark" size="lg" />
           </motion.div>
         </motion.div>
       )}

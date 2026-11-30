@@ -18,6 +18,16 @@ export function BlogPage() {
       <SeoHead
         title="Insights & Guides | Branding, Real Estate, Study Abroad & Loans | SHIVA GROUP"
         description="Read practical guides from SHIVA GROUP covering branding, digital marketing, Hyderabad real estate, interior living, overseas education, and education loans."
+        keywords={[
+          'Branding tips Hyderabad',
+          'Hyderabad real estate guide',
+          'Study abroad guide India',
+          'Overseas education loan guide',
+        ]}
+        breadcrumbs={[
+          { name: 'Home', path: '/' },
+          { name: 'Insights', path: '/blog' },
+        ]}
       />
 
       <section className="shiva-hero-bg pt-28 pb-14 sm:pt-32">
