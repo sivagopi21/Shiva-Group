@@ -130,8 +130,9 @@ function AppShell() {
 }
 
 export default function App() {
+  const routerBase = import.meta.env.BASE_URL.replace(/\/$/, '') || undefined;
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBase}>
       <AppShell />
     </BrowserRouter>
   );

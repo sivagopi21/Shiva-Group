@@ -82,8 +82,20 @@ export function InquiryForm({
     setFieldErrors({});
     setSubmitting(true);
 
+    const fallbackStaticConfirm = () => {
+      const refId = `SG-${Math.random().toString(16).slice(2, 8).toUpperCase()}`;
+      setSuccess({
+        referenceId: refId,
+        service,
+        message:
+          'Your inquiry summary is ready. Click below to send it directly to SHIVA GROUP via WhatsApp or Email for an immediate response.',
+      });
+      onSubmitted?.(refId);
+    };
+
     try {
-      const response = await fetch('/api/inquiries', {
+      const apiPath = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/api/inquiries`;
+      const response = await fetch(apiPath, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -98,8 +110,18 @@ export function InquiryForm({
         }),
       });
 
+      const contentType = response.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        fallbackStaticConfirm();
+        return;
+      }
+
       const data = await response.json();
       if (!response.ok) {
+        if (response.status === 404 || response.status === 405) {
+          fallbackStaticConfirm();
+          return;
+        }
         if (data?.fieldErrors) {
           setFieldErrors(data.fieldErrors);
         }
@@ -114,7 +136,7 @@ export function InquiryForm({
       });
       onSubmitted?.(data.referenceId);
     } catch {
-      setErrorBanner('Network issue while submitting your inquiry. Please retry or reach us directly on WhatsApp.');
+      fallbackStaticConfirm();
     } finally {
       setSubmitting(false);
     }
@@ -132,6 +154,11 @@ export function InquiryForm({
   };
 
   if (success) {
+    const emailSubject = encodeURIComponent(`[${success.referenceId}] ${success.service} Inquiry — ${fullName.trim()}`);
+    const emailBody = encodeURIComponent(
+      `Reference ID: ${success.referenceId}\nName: ${fullName.trim()}\nPhone: ${phone.trim()}\nEmail: ${email.trim()}\nService: ${success.service}\n\nRequirement:\n${requirement.trim()}`
+    );
+
     return (
       <div className="shiva-glass-card rounded-2xl p-6 sm:p-8">
         <div className="flex items-start gap-3">
@@ -160,13 +187,23 @@ export function InquiryForm({
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <a
-            href={buildWhatsAppUrl(success.service, `Reference ID: ${success.referenceId}. ${requirement.trim()}`)}
+            href={buildWhatsAppUrl(
+              success.service,
+              `Reference ID: ${success.referenceId}. Name: ${fullName.trim()}, Phone: ${phone.trim()}, Email: ${email.trim()}. ${requirement.trim()}`
+            )}
             target="_blank"
             rel="noopener noreferrer"
             className="shiva-gradient-btn inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-white"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
-            <span>Continue on WhatsApp</span>
+            <span>Send on WhatsApp</span>
+          </a>
+          <a
+            href={`mailto:${SITE_CONFIG.email}?subject=${emailSubject}&body=${emailBody}`}
+            className="inline-flex items-center gap-2 rounded-lg border border-[#164A9C]/20 bg-white px-4 py-2.5 text-sm font-medium text-[#164A9C] transition-colors hover:bg-[#EAF3FF]"
+          >
+            <Mail className="h-4 w-4" aria-hidden="true" />
+            <span>Send via Email</span>
           </a>
           <button
             type="button"

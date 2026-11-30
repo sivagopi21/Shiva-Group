@@ -3,8 +3,12 @@ interface BrandLogoProps {
   size?: 'sm' | 'md' | 'lg';
 }
 
-export const LOGO_ASSET_PATH = '/assets/aistudio/shiva-logo-transparent.png';
-export const LOGO_DARK_BG_PATH = '/assets/aistudio/shiva-logo-darkbg.png';
+const BASE_PREFIX = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+export const LOGO_ASSET_PATH = `${BASE_PREFIX}assets/aistudio/shiva-logo-transparent.png`;
+export const LOGO_DARK_BG_PATH = `${BASE_PREFIX}assets/aistudio/shiva-logo-darkbg.png`;
 
 /**
  * Displays the authentic SHIVA GROUP logo with background removed,

@@ -50,8 +50,10 @@ export function SeoHead({
   useEffect(() => {
     document.title = title;
     const origin = window.location.origin;
+    const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+    const siteRoot = `${origin}${basePath}`;
     const canonicalUrl = `${origin}${window.location.pathname}`;
-    const logoUrl = `${origin}${LOGO_ASSET_PATH}`;
+    const logoUrl = new URL(LOGO_ASSET_PATH, origin).toString();
 
     setMetaTag('meta[name="description"]', 'name', 'description', description);
     if (keywords && keywords.length > 0) {
@@ -74,8 +76,8 @@ export function SeoHead({
     }
     canonical.href = canonicalUrl;
 
-    const orgId = `${origin}/#organization`;
-    const websiteId = `${origin}/#website`;
+    const orgId = `${siteRoot}/#organization`;
+    const websiteId = `${siteRoot}/#website`;
 
     const graph: Array<Record<string, unknown>> = [
       {
@@ -83,7 +85,7 @@ export function SeoHead({
         '@id': orgId,
         name: SITE_CONFIG.brandName,
         alternateName: 'Shiva Group Hyderabad',
-        url: origin,
+        url: `${siteRoot}/`,
         logo: {
           '@type': 'ImageObject',
           url: logoUrl,
@@ -125,14 +127,14 @@ export function SeoHead({
             '@type': 'OfferCatalog',
             name: v.name,
             description: v.shortDescription,
-            url: `${origin}${v.route}`,
+            url: `${siteRoot}${v.route}`,
           })),
         },
       },
       {
         '@type': 'WebSite',
         '@id': websiteId,
-        url: origin,
+        url: `${siteRoot}/`,
         name: SITE_CONFIG.brandName,
         description: SITE_CONFIG.seo.homeDescription,
         publisher: { '@id': orgId },
@@ -147,7 +149,7 @@ export function SeoHead({
           '@type': 'ListItem',
           position: index + 1,
           name: crumb.name,
-          item: `${origin}${crumb.path}`,
+          item: `${siteRoot}${crumb.path}`,
         })),
       });
     }

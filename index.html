@@ -33,7 +33,7 @@
       property="og:description"
       content="SHIVA GROUP in Hyderabad offers graphic design, digital marketing, residential real estate & interior sales, study abroad counselling, and education loan assistance across Telangana & Andhra Pradesh."
     />
-    <meta property="og:image" content="/assets/aistudio/shiva-logo-transparent.png" />
+    <meta property="og:image" content="assets/aistudio/shiva-logo-transparent.png" />
     <meta property="og:image:alt" content="SHIVA GROUP Logo" />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -45,8 +45,42 @@
       name="twitter:description"
       content="SHIVA GROUP connects brands, homebuyers, and students in Hyderabad, Telangana & Andhra Pradesh across Design & Marketing, Real Estate, Study Abroad, and Education Loans."
     />
-    <meta name="twitter:image" content="/assets/aistudio/shiva-logo-transparent.png" />
+    <meta name="twitter:image" content="assets/aistudio/shiva-logo-transparent.png" />
     <meta name="theme-color" content="#0B1F46" />
+
+    <script id="shiva-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
+            "name": "SHIVA GROUP",
+            "alternateName": "Shiva Group Hyderabad",
+            "description": "SHIVA GROUP in Hyderabad offers graphic design, digital marketing, residential real estate & interior sales, study abroad counselling, and education loan assistance across Telangana & Andhra Pradesh.",
+            "telephone": "+919581425197",
+            "email": "shivagroup5197@gmail.com",
+            "priceRange": "$$",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Hyderabad",
+              "addressRegion": "Telangana",
+              "addressCountry": "IN"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 17.385,
+              "longitude": 78.4867
+            },
+            "areaServed": ["Hyderabad", "Telangana", "Andhra Pradesh", "India"]
+          },
+          {
+            "@type": "WebSite",
+            "name": "SHIVA GROUP",
+            "inLanguage": "en-IN"
+          }
+        ]
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,6 +91,21 @@
   </head>
   <body class="bg-white text-[#0B1F46] antialiased selection:bg-[#258BEE]/20 selection:text-[#0B1F46]">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width: 960px; margin: 40px auto; padding: 24px; font-family: sans-serif; color: #0b1f46;">
+        <h1>SHIVA GROUP Hyderabad — Creative, Realty, Education &amp; Finance</h1>
+        <p>
+          SHIVA GROUP is a multi-sector corporate platform in Hyderabad serving Telangana, Andhra Pradesh, and India
+          across four core verticals: Graphic Design &amp; Digital Marketing, Residential Real Estate &amp; Interior
+          Sales, Study Abroad Counselling (UK, USA, Canada, Australia, Ireland, France, Germany), and Education Loan
+          Assistance.
+        </p>
+        <p>
+          Phone / WhatsApp: <a href="tel:+919581425197">+91 95814 25197</a> | Email:
+          <a href="mailto:shivagroup5197@gmail.com">shivagroup5197@gmail.com</a>
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
